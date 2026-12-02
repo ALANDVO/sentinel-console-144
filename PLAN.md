@@ -50,7 +50,7 @@ Tests: `backend/tests/test_skill_package.py`
 
 ### accessibility-fixes — Accessibility fixes for example cards
 
-Status: planned
+Status: in_progress
 
 Acceptance:
 - Example cards expose link role to AT
