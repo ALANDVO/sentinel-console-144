@@ -12,8 +12,16 @@
         "GET /api/health returns 200 with {status: ok}",
         "Frontend loads and displays basic page"
       ],
-      "implementation": ["backend/main.py", "frontend/src/App.jsx", "frontend/src/App.css", "frontend/src/index.css", "frontend/index.html"],
-      "tests": ["Manual verification: both servers start, health endpoint returns 200, frontend renders"]
+      "implementation": [
+        "backend/main.py",
+        "frontend/src/App.jsx",
+        "frontend/src/App.css",
+        "frontend/src/index.css",
+        "frontend/index.html"
+      ],
+      "tests": [
+        "Manual verification: both servers start, health endpoint returns 200, frontend renders"
+      ]
     },
     {
       "id": "anti-slop-rules",
@@ -24,8 +32,15 @@
         "CLI/API to lint design tokens",
         "Ban list enforcement for sloppy patterns"
       ],
-      "implementation": ["backend/config/rules.json", "backend/rules/engine.py", "backend/api/lint.py", "backend/main.py"],
-      "tests": ["Manual verification: python -c 'from rules.engine import get_engine; e = get_engine(); print(e.lint_css(\"color: #ff0000; margin: 5px;\"))'"]
+      "implementation": [
+        "backend/config/rules.json",
+        "backend/rules/engine.py",
+        "backend/api/lint.py",
+        "backend/main.py"
+      ],
+      "tests": [
+        "Manual verification: python -c 'from rules.engine import get_engine; e = get_engine(); print(e.lint_css(\"color: #ff0000; margin: 5px;\"))'"
+      ]
     },
     {
       "id": "skill-package",
@@ -36,13 +51,20 @@
         "References copied into skills/hallmark/references/",
         "npx skills add works without broken links"
       ],
-      "implementation": ["skills/hallmark/SKILL.md", "skills/hallmark/references/design-tokens.md", "skills/hallmark/references/rules.json", "skills/hallmark/references/README.md"],
-      "tests": ["backend/tests/test_skill_package.py"]
+      "implementation": [
+        "skills/hallmark/SKILL.md",
+        "skills/hallmark/references/design-tokens.md",
+        "skills/hallmark/references/rules.json",
+        "skills/hallmark/references/README.md"
+      ],
+      "tests": [
+        "backend/tests/test_skill_package.py"
+      ]
     },
     {
       "id": "accessibility-fixes",
       "title": "Accessibility fixes for example cards",
-      "status": "planned",
+      "status": "in_progress",
       "acceptance": [
         "Example cards expose link role to AT",
         "Cards appear in links rotor"
