@@ -64,13 +64,17 @@
     {
       "id": "accessibility-fixes",
       "title": "Accessibility fixes for example cards",
-      "status": "in_progress",
+      "status": "done",
       "acceptance": [
         "Example cards expose link role to AT",
         "Cards appear in links rotor"
       ],
-      "implementation": [],
-      "tests": []
+      "implementation": [
+        "frontend/src/App.jsx"
+      ],
+      "tests": [
+        "Verify anchor elements have role=link attribute"
+      ]
     },
     {
       "id": "reduced-motion",
