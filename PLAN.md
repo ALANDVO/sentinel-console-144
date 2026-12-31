@@ -50,11 +50,15 @@ Tests: `backend/tests/test_skill_package.py`
 
 ### accessibility-fixes — Accessibility fixes for example cards
 
-Status: in_progress
+Status: done
 
 Acceptance:
 - Example cards expose link role to AT
 - Cards appear in links rotor
+
+Implementation: `frontend/src/App.jsx`
+
+Tests: `Verify anchor elements have role=link attribute`
 
 ### reduced-motion — Reduced motion support for demo videos
 
